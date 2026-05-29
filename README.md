@@ -4,9 +4,9 @@
 
 **The most aggressively purple VS Code theme in existence. Your eyes will thank you. Your coworkers will question your life choices.**
 
-[![Version](https://img.shields.io/visual-studio-marketplace/v/jeremy-gower.purply-theme?style=for-the-badge&color=8b5cf6)](https://marketplace.visualstudio.com/items?itemName=jeremy-gower.purply-theme)
-[![Downloads](https://img.shields.io/visual-studio-marketplace/d/jeremy-gower.purply-theme?style=for-the-badge&color=c084fc)](https://marketplace.visualstudio.com/items?itemName=jeremy-gower.purply-theme)
-[![Rating](https://img.shields.io/visual-studio-marketplace/r/jeremy-gower.purply-theme?style=for-the-badge&color=a855f7)](https://marketplace.visualstudio.com/items?itemName=jeremy-gower.purply-theme)
+[![Version](https://vsmarketplacebadges.dev/version-short/jeremy-gower.purply-theme.svg?style=for-the-badge&color=8b5cf6)](https://marketplace.visualstudio.com/items?itemName=jeremy-gower.purply-theme)
+[![Installs](https://vsmarketplacebadges.dev/installs-short/jeremy-gower.purply-theme.svg?style=for-the-badge&color=c084fc)](https://marketplace.visualstudio.com/items?itemName=jeremy-gower.purply-theme)
+[![Rating](https://vsmarketplacebadges.dev/rating-star/jeremy-gower.purply-theme.svg?style=for-the-badge&color=a855f7)](https://marketplace.visualstudio.com/items?itemName=jeremy-gower.purply-theme)
 [![Purple Level](https://img.shields.io/badge/Purple%20Level-Over%209000-blueviolet?style=for-the-badge)](https://knowyourmeme.com/memes/its-over-9000)
 
 </div>
