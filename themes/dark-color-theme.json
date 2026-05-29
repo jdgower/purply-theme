@@ -639,11 +639,7 @@
     // Variables
     {
       "name": "Variables",
-      "scope": [
-        "variable",
-        "variable.other",
-        "meta.definition.variable"
-      ],
+      "scope": ["variable", "variable.other", "meta.definition.variable"],
       "settings": {
         "foreground": "#e0def4"
       }
@@ -788,10 +784,7 @@
     },
     {
       "name": "CSS Units",
-      "scope": [
-        "keyword.other.unit.css",
-        "keyword.other.unit.scss"
-      ],
+      "scope": ["keyword.other.unit.css", "keyword.other.unit.scss"],
       "settings": {
         "foreground": "#ff79c6"
       }
@@ -839,10 +832,7 @@
     },
     {
       "name": "YAML Values",
-      "scope": [
-        "string.unquoted.plain.out.yaml",
-        "string.unquoted.block.yaml"
-      ],
+      "scope": ["string.unquoted.plain.out.yaml", "string.unquoted.block.yaml"],
       "settings": {
         "foreground": "#98c379"
       }
@@ -969,7 +959,10 @@
     },
     {
       "name": "Markdown Blockquote",
-      "scope": ["markup.quote.markdown", "punctuation.definition.quote.begin.markdown"],
+      "scope": [
+        "markup.quote.markdown",
+        "punctuation.definition.quote.begin.markdown"
+      ],
       "settings": {
         "foreground": "#8b7b93",
         "fontStyle": "italic"
@@ -1077,10 +1070,7 @@
     },
     {
       "name": "Rust Attributes",
-      "scope": [
-        "meta.attribute.rust",
-        "punctuation.definition.attribute.rust"
-      ],
+      "scope": ["meta.attribute.rust", "punctuation.definition.attribute.rust"],
       "settings": {
         "foreground": "#8b7b93"
       }
@@ -1097,10 +1087,7 @@
     // ---- Go ----
     {
       "name": "Go Package",
-      "scope": [
-        "entity.name.package.go",
-        "entity.name.import.go"
-      ],
+      "scope": ["entity.name.package.go", "entity.name.import.go"],
       "settings": {
         "foreground": "#c4a7e7"
       }
@@ -1135,10 +1122,7 @@
     },
     {
       "name": "Shell Commands",
-      "scope": [
-        "entity.name.command.shell",
-        "support.function.external.shell"
-      ],
+      "scope": ["entity.name.command.shell", "support.function.external.shell"],
       "settings": {
         "foreground": "#22c55e"
       }
@@ -1186,17 +1170,17 @@
     // ---- PHP ----
     {
       "name": "PHP Variables",
-      "scope": [
-        "variable.other.php",
-        "punctuation.definition.variable.php"
-      ],
+      "scope": ["variable.other.php", "punctuation.definition.variable.php"],
       "settings": {
         "foreground": "#e0def4"
       }
     },
     {
       "name": "PHP Tags",
-      "scope": ["punctuation.section.embedded.begin.php", "punctuation.section.embedded.end.php"],
+      "scope": [
+        "punctuation.section.embedded.begin.php",
+        "punctuation.section.embedded.end.php"
+      ],
       "settings": {
         "foreground": "#eb6f92"
       }
@@ -1320,10 +1304,7 @@
     },
     {
       "name": "Regex Anchors & Assertions",
-      "scope": [
-        "keyword.control.anchor.regexp",
-        "keyword.operator.or.regexp"
-      ],
+      "scope": ["keyword.control.anchor.regexp", "keyword.operator.or.regexp"],
       "settings": {
         "foreground": "#c678dd"
       }
